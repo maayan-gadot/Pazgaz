@@ -1,0 +1,9 @@
+openpyxl
+python-bidi
+pandas
+numpy
+matplotlib
+folium
+geopy
+sqlalchemy
+psycopg2-binary
